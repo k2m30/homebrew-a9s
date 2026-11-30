@@ -5,21 +5,21 @@
 class A9s < Formula
   desc "Terminal UI AWS Resource Manager"
   homepage "https://github.com/k2m30/a9s"
-  version "3.60.0"
+  version "3.60.1"
   license "GPL-3.0-or-later"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/k2m30/a9s/releases/download/v3.60.0/a9s_3.60.0_darwin_amd64.tar.gz"
-      sha256 "d6849de1a2cda34f9aea427408210a385e4a603293cb801e219c2bf2d4bbefec"
+      url "https://github.com/k2m30/a9s/releases/download/v3.60.1/a9s_3.60.1_darwin_amd64.tar.gz"
+      sha256 "31e439fdc25e388db6521d700aa862dc7658048c8ff7304fce33cfe2b6d4d9fe"
 
       define_method(:install) do
         bin.install "a9s"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/k2m30/a9s/releases/download/v3.60.0/a9s_3.60.0_darwin_arm64.tar.gz"
-      sha256 "7c14c5eeb2d91068a7b4c59b6776c99364cc4b816bd50b696b67ac2a42f7786c"
+      url "https://github.com/k2m30/a9s/releases/download/v3.60.1/a9s_3.60.1_darwin_arm64.tar.gz"
+      sha256 "0fd4f350c853a7dc562eed05a21b677580733481aae11e40c6b245839017c608"
 
       define_method(:install) do
         bin.install "a9s"
@@ -29,15 +29,15 @@ class A9s < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/k2m30/a9s/releases/download/v3.60.0/a9s_3.60.0_linux_amd64.tar.gz"
-      sha256 "81689e443b12374e7f73e3d6d7478f257d3002fd526d70ad165fb1747e6c863c"
+      url "https://github.com/k2m30/a9s/releases/download/v3.60.1/a9s_3.60.1_linux_amd64.tar.gz"
+      sha256 "1becd7b1348d02a2388273e32a75420f6fd24c869576ef7a6805cc4971baa908"
       define_method(:install) do
         bin.install "a9s"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/k2m30/a9s/releases/download/v3.60.0/a9s_3.60.0_linux_arm64.tar.gz"
-      sha256 "59976f50b67ed4fb3566fc0c085db5b61c80a4ed5538af4d2e1fbdb846f111ef"
+      url "https://github.com/k2m30/a9s/releases/download/v3.60.1/a9s_3.60.1_linux_arm64.tar.gz"
+      sha256 "c7efd1f27f8da10aaf8b63499ac536c6c02a378fd935badaceaac1ae573be12b"
       define_method(:install) do
         bin.install "a9s"
       end
